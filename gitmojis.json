@@ -1,0 +1,118 @@
+{
+  "gitmojis": [
+    {
+      "emoji": "✨",
+      "code": ":sparkles:",
+      "description": "Add a feature",
+      "name": "sparkles"
+    },
+    {
+      "emoji": "🔀",
+      "code": ":twisted_rightwards_arrows:",
+      "description": "Commit a merge",
+      "name": "twisted_rightwards_arrows"
+    },
+    {
+      "emoji": "🎨",
+      "code": ":art:",
+      "description": "Modify code syntax only (refactoring)",
+      "name": "art"
+    },
+    {
+      "emoji": "📝",
+      "code": ":memo:",
+      "description": "Write documentation",
+      "name": "memo"
+    },
+    {
+      "emoji": "🐛",
+      "code": ":bug:",
+      "description": "Fix a bug",
+      "name": "bug"
+    },
+    {
+      "emoji": "🔥",
+      "code": ":fire:",
+      "description": "Delete files or code",
+      "name": "fire"
+    },
+    {
+      "emoji": "💚",
+      "code": ":green_heart:",
+      "description": "Fix pipelines",
+      "name": "green_heart"
+    },
+    {
+      "emoji": "🦺",
+      "code": ":safety_vest:",
+      "description": "Modify tests",
+      "name": "safety_vest"
+    },
+    {
+      "emoji": "🔐",
+      "code": ":closed_lock_with_key:",
+      "description": "Fix security issues",
+      "name": "closed_lock_with_key"
+    },
+    {
+      "emoji": "⬆️",
+      "code": ":arrow_up:",
+      "description": "Upgrade dependencies",
+      "name": "arrow_up"
+    },
+    {
+      "emoji": "⬇️",
+      "code": ":arrow_down:",
+      "description": "Downgrade dependencies",
+      "name": "arrow_down"
+    },
+    {
+      "emoji": "👕",
+      "code": ":shirt:",
+      "description": "Fix errors or warnings from linting or code analysis tools (e.g. SonarQube)",
+      "name": "shirt"
+    },
+    {
+      "emoji": "🚚",
+      "code": ":truck:",
+      "description": "Move files or code",
+      "name": "truck"
+    },
+    {
+      "emoji": "🐎",
+      "code": ":racehorse:",
+      "description": "Improve performance",
+      "name": "racehorse"
+    },
+    {
+      "emoji": "🚱",
+      "code": ":non-potable_water:",
+      "description": "Fix memory leaks",
+      "name": "non-potable_water"
+    },
+    {
+      "emoji": "🖌️",
+      "code": ":paintbrush:",
+      "description": "Modify only the visual design of the application",
+      "name": "paintbrush"
+    },
+    {
+      "emoji": "🔧",
+      "code": ":wrench:",
+      "description": "Modify configurations",
+      "name": "wrench"
+    },
+    {
+      "emoji": "➕",
+      "code": ":heavy_plus_sign:",
+      "description": "Add dependencies",
+      "name": "heavy_plus_sign"
+    },
+    {
+      "emoji": "➖",
+      "code": ":heavy_minus_sign:",
+      "description": "Delete dependencies",
+      "name": "heavy_minus_sign"
+    }
+  ]
+}
